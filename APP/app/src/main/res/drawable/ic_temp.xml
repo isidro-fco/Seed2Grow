@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ícono del diseño de Figma (Seed2Grow · Rediseño). Se tiñe desde Compose. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="20dp"
+    android:height="20dp"
+    android:viewportWidth="20"
+    android:viewportHeight="20">
+    <path
+        android:pathData="M11.6667 3.33333V12.1167C12.3021 12.4836 12.7988 13.0499 13.0796 13.7278C13.3604 14.4057 13.4097 15.1574 13.2198 15.8661C13.0298 16.5749 12.6114 17.2012 12.0292 17.6479C11.4471 18.0946 10.7338 18.3368 10 18.3368C9.26622 18.3368 8.55294 18.0946 7.9708 17.6479C7.38865 17.2012 6.97016 16.5749 6.78025 15.8661C6.59033 15.1574 6.6396 14.4057 6.9204 13.7278C7.20121 13.0499 7.69786 12.4836 8.33333 12.1167V3.33333C8.33333 2.89131 8.50893 2.46738 8.82149 2.15482C9.13405 1.84226 9.55797 1.66667 10 1.66667C10.442 1.66667 10.866 1.84226 11.1785 2.15482C11.4911 2.46738 11.6667 2.89131 11.6667 3.33333Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

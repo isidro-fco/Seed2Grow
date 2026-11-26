@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ícono del diseño de Figma (Seed2Grow · Rediseño). Se tiñe desde Compose. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="20dp"
+    android:height="20dp"
+    android:viewportWidth="20"
+    android:viewportHeight="20">
+    <path
+        android:pathData="M10 16.6667H10.0083"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M1.66667 7.35C3.95843 5.30019 6.92528 4.16695 10 4.16695C13.0747 4.16695 16.0416 5.30019 18.3333 7.35"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M4.16667 10.7158C5.72441 9.18894 7.81873 8.33369 10 8.33369C12.1813 8.33369 14.2756 9.18894 15.8333 10.7158"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M7.08333 13.6908C7.8622 12.9274 8.90936 12.4998 10 12.4998C11.0906 12.4998 12.1378 12.9274 12.9167 13.6908"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

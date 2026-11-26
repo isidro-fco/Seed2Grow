@@ -1,0 +1,15 @@
+## Dependencias externas de Seed2Grow.
+## En ESP-IDF 5.3 - 5.x, "mqtt" y "json" (cJSON) vienen dentro de IDF y no hace
+## falta descargar nada. A partir de ESP-IDF 6.0 se movieron al Component Manager,
+## por eso se agregan solo con esa condición.
+dependencies:
+  idf:
+    version: ">=5.3.0"
+  espressif/mqtt:
+    version: "^1.0.0"
+    rules:
+      - if: "idf_version >=6.0.0"
+  espressif/cjson:
+    version: "^1.7.18"
+    rules:
+      - if: "idf_version >=6.0.0"

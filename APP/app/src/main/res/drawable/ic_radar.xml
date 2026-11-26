@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ícono del diseño de Figma (Seed2Grow · Rediseño). Se tiñe desde Compose. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="22dp"
+    android:height="22dp"
+    android:viewportWidth="22"
+    android:viewportHeight="22">
+    <path
+        android:pathData="M17.4808 4.51917C16.0535 3.09028 14.1942 2.17279 12.1918 1.90923C10.1894 1.64567 8.15599 2.05079 6.4075 3.06167"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M3.66667 5.5H3.67667"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M2.09917 8.81833C1.7555 10.2181 1.74678 11.6793 2.07371 13.0831C2.40064 14.4869 3.054 15.7938 3.98075 16.8978C4.9075 18.0017 6.08152 18.8715 7.40749 19.4367C8.73346 20.0018 10.174 20.2462 11.6122 20.1502C13.0504 20.0542 14.4456 19.6204 15.6847 18.884C16.9238 18.1476 17.9717 17.1294 18.7435 15.912C19.5152 14.6947 19.989 13.3125 20.1264 11.8777C20.2638 10.4428 20.0609 8.99586 19.5342 7.65417"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M14.8867 7.11333C14.3591 6.58273 13.7289 6.16535 13.0345 5.88671C12.3401 5.60808 11.5961 5.47406 10.8482 5.49286C10.1002 5.51165 9.36391 5.68286 8.68438 5.99601C8.00485 6.30917 7.39636 6.75767 6.89614 7.3141C6.39592 7.87052 6.01449 8.52316 5.77519 9.23207C5.5359 9.94099 5.44376 10.6913 5.50442 11.437C5.56508 12.1828 5.77726 12.9083 6.12799 13.5692C6.47871 14.2302 6.9606 14.8126 7.54417 15.2808"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M11 16.5H11.01"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M16.4908 10.6883C16.5407 11.5604 16.3821 12.4319 16.0282 13.2305C15.6744 14.0291 15.1354 14.7319 14.4558 15.2808"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M12.8333 11C12.8333 12.0125 12.0125 12.8333 11 12.8333C9.98748 12.8333 9.16667 12.0125 9.16667 11C9.16667 9.98748 9.98748 9.16667 11 9.16667C12.0125 9.16667 12.8333 9.98748 12.8333 11Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M12.2925 9.7075L17.4808 4.51917"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

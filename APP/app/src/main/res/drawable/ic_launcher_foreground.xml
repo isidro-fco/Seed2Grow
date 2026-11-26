@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Brote con dos hojas sobre la tierra (icono de Seed2Grow) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- tallo -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,50 L56,50 L56,78 L52,78 Z" />
+    <!-- hoja izquierda -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,60 C44,60 34,52 34,40 C46,40 54,48 54,60 Z" />
+    <!-- hoja derecha -->
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M54,52 C54,40 62,31 75,31 C75,44 66,52 54,52 Z" />
+    <!-- tierra -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,78 L72,78 Q72,83 67,83 L41,83 Q36,83 36,78 Z" />
+</vector>

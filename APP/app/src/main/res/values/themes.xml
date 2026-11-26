@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema de la ventana; los colores de la interfaz los pone Compose (ui/theme) -->
+    <style name="Theme.Seed2Grow" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/ventana_clara</item>
+    </style>
+</resources>

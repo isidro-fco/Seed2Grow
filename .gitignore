@@ -1,0 +1,9 @@
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+ESP32/main/secrets.h
+
+# Configuración local del editor (rutas de esta computadora)
+.vscode/

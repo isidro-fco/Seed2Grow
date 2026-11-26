@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ícono del diseño de Figma (Seed2Grow · Rediseño). Se tiñe desde Compose. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="22dp"
+    android:height="22dp"
+    android:viewportWidth="22"
+    android:viewportHeight="22">
+    <path
+        android:pathData="M18.3333 6.41667H10.0833"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M12.8333 15.5833H4.58333"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M18.3333 15.5833C18.3333 17.1021 17.1021 18.3333 15.5833 18.3333C14.0645 18.3333 12.8333 17.1021 12.8333 15.5833C12.8333 14.0645 14.0645 12.8333 15.5833 12.8333C17.1021 12.8333 18.3333 14.0645 18.3333 15.5833Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M9.16667 6.41667C9.16667 7.93545 7.93545 9.16667 6.41667 9.16667C4.89788 9.16667 3.66667 7.93545 3.66667 6.41667C3.66667 4.89788 4.89788 3.66667 6.41667 3.66667C7.93545 3.66667 9.16667 4.89788 9.16667 6.41667Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
