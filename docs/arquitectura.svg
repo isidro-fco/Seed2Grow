@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2E7D4F"/>
+    </marker>
+  </defs>
+  <rect width="960" height="560" rx="16" fill="#F3F5EE"/>
+  <text x="480" y="44" text-anchor="middle" font-size="22" font-weight="700" fill="#15211A">Arquitectura de Seed2Grow</text>
+
+  <!-- App -->
+  <rect x="40" y="80" width="240" height="150" rx="14" fill="#FFFFFF" stroke="#2A7FC0" stroke-width="2"/>
+  <text x="160" y="118" text-anchor="middle" font-size="18" font-weight="700" fill="#15211A">App Android</text>
+  <text x="160" y="146" text-anchor="middle" font-size="13" fill="#5A6A5F">Kotlin + Jetpack Compose</text>
+  <text x="160" y="168" text-anchor="middle" font-size="13" fill="#5A6A5F">Panel · Control · Ajustes</text>
+  <text x="160" y="190" text-anchor="middle" font-size="13" fill="#5A6A5F">Historial de 10 min</text>
+  <text x="160" y="212" text-anchor="middle" font-size="12" fill="#87958B">v1.3.0</text>
+
+  <!-- ESP32 -->
+  <rect x="360" y="80" width="240" height="150" rx="14" fill="#D4EEDC" stroke="#2E7D4F" stroke-width="2"/>
+  <text x="480" y="118" text-anchor="middle" font-size="18" font-weight="700" fill="#0D3B21">ESP32 (ESP-WROOM-32)</text>
+  <text x="480" y="146" text-anchor="middle" font-size="13" fill="#0D3B21">Firmware C · ESP-IDF · FreeRTOS</text>
+  <text x="480" y="168" text-anchor="middle" font-size="13" fill="#0D3B21">Control AUTO / MANUAL</text>
+  <text x="480" y="190" text-anchor="middle" font-size="13" fill="#0D3B21">Configuración en NVS</text>
+  <text x="480" y="212" text-anchor="middle" font-size="12" fill="#2E7D4F">v1.2.0</text>
+
+  <!-- Adafruit IO -->
+  <rect x="680" y="80" width="240" height="150" rx="14" fill="#FFFFFF" stroke="#6B5BB5" stroke-width="2"/>
+  <text x="800" y="118" text-anchor="middle" font-size="18" font-weight="700" fill="#15211A">Adafruit IO</text>
+  <text x="800" y="146" text-anchor="middle" font-size="13" fill="#5A6A5F">Dashboard web</text>
+  <text x="800" y="168" text-anchor="middle" font-size="13" fill="#5A6A5F">10 feeds (datos, estado</text>
+  <text x="800" y="190" text-anchor="middle" font-size="13" fill="#5A6A5F">y control)</text>
+
+  <!-- Enlaces -->
+  <line x1="284" y1="155" x2="356" y2="155" stroke="#2E7D4F" stroke-width="2.5" marker-start="url(#f)" marker-end="url(#f)"/>
+  <text x="320" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#15211A">BLE</text>
+  <text x="320" y="178" text-anchor="middle" font-size="11" fill="#5A6A5F">GATT · JSON</text>
+  <text x="320" y="194" text-anchor="middle" font-size="11" fill="#5A6A5F">con PIN</text>
+
+  <line x1="604" y1="155" x2="676" y2="155" stroke="#2E7D4F" stroke-width="2.5" marker-start="url(#f)" marker-end="url(#f)"/>
+  <text x="640" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#15211A">MQTT/TLS</text>
+  <text x="640" y="178" text-anchor="middle" font-size="11" fill="#5A6A5F">por Wi-Fi</text>
+  <text x="640" y="194" text-anchor="middle" font-size="11" fill="#5A6A5F">puerto 8883</text>
+
+  <!-- Sensores -->
+  <rect x="110" y="320" width="320" height="200" rx="14" fill="#FFFFFF" stroke="#DCE3D4" stroke-width="2"/>
+  <text x="270" y="354" text-anchor="middle" font-size="16" font-weight="700" fill="#15211A">Sensores (entradas)</text>
+  <circle cx="140" cy="390" r="6" fill="#D9792A"/>
+  <text x="156" y="395" font-size="13" fill="#15211A">BME280 · temperatura, humedad, presión (I2C)</text>
+  <circle cx="140" cy="426" r="6" fill="#8A6440"/>
+  <text x="156" y="431" font-size="13" fill="#15211A">5× FC-28 · humedad del suelo (ADC1)</text>
+  <circle cx="140" cy="462" r="6" fill="#C99A0E"/>
+  <text x="156" y="467" font-size="13" fill="#15211A">Fotorresistencia · nivel de luz (ADC1)</text>
+  <text x="270" y="503" text-anchor="middle" font-size="12" fill="#87958B">lectura cada 2 s</text>
+
+  <!-- Actuadores -->
+  <rect x="530" y="320" width="320" height="200" rx="14" fill="#FFFFFF" stroke="#DCE3D4" stroke-width="2"/>
+  <text x="690" y="354" text-anchor="middle" font-size="16" font-weight="700" fill="#15211A">Actuadores y salidas</text>
+  <circle cx="560" cy="386" r="6" fill="#2A7FC0"/>
+  <text x="576" y="391" font-size="13" fill="#15211A">Bomba de agua 12 V (relé)</text>
+  <circle cx="560" cy="412" r="6" fill="#2E7D4F"/>
+  <text x="576" y="417" font-size="13" fill="#15211A">Ventilador inyector (relé)</text>
+  <circle cx="560" cy="438" r="6" fill="#2E7D4F"/>
+  <text x="576" y="443" font-size="13" fill="#15211A">Ventilador extractor (relé)</text>
+  <circle cx="560" cy="464" r="6" fill="#5A6A5F"/>
+  <text x="576" y="469" font-size="13" fill="#15211A">Pantalla OLED SSD1306 (I2C)</text>
+  <circle cx="560" cy="490" r="6" fill="#6B5BB5"/>
+  <text x="576" y="495" font-size="13" fill="#15211A">LED RGB de estado (PWM)</text>
+
+  <!-- Conexiones al ESP32 -->
+  <path d="M270,316 L270,276 L440,276 L440,234" fill="none" stroke="#2E7D4F" stroke-width="2.5" marker-end="url(#f)"/>
+  <path d="M520,234 L520,276 L690,276 L690,316" fill="none" stroke="#2E7D4F" stroke-width="2.5" marker-end="url(#f)"/>
+</svg>
