@@ -6,7 +6,7 @@ Proyecto de la materia *Internet de las Cosas* · UABC · FIAD · Grupo 961.
 
 **Integrantes:** Isidro Francisco Pérez Paz · Ángel Rey Rodríguez · Héctor Alfredo Vásquez Carpio
 
-> 🎥 **Video demo:** [Ver en Google Drive](https://drive.google.com/file/d/1S_I2XI9SNE7b4EJDTNm7iY5kRcm14d3e/view?usp=sharing)
+> 🎥 **Video demo:** [Ver en Google Drive](https://drive.google.com/file/d/1LGIG6saci_ft0pddXYaySfNVvi8sIEla/view?usp=drive_link)
 
 ---
 
