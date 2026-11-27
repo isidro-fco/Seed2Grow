@@ -16,4 +16,4 @@ Entrega final del mini invernadero inteligente IoT.
 
 ## Video demo
 
-_Pendiente: agregar enlace._
+https://drive.google.com/file/d/1S_I2XI9SNE7b4EJDTNm7iY5kRcm14d3e/view?usp=drive_link
